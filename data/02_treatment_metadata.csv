@@ -1,0 +1,8 @@
+treatment_id,treatment_code,treatment_name_zh,treatment_name_latin,treatment_type,strain_codes,inoculation_ratio,compatible,enzyme_assay_included,degradation_assay_included,is_synthetic,source_ref,notes
+T01,Tal,安拉阿巴德篮状菌,Talaromyces allahabadensis,single,FU-1,1,NA,true,true,false,Table 1; Table 2; Fig. 2,单菌处理；compatible 不适用
+T02,Tac,刺孢篮状菌,Talaromyces aculeatus,single,FU-2,1,NA,true,true,false,Table 1; Table 2; Fig. 2,单菌处理；compatible 不适用
+T03,Ani,黑曲霉,Aspergillus niger,single,FU-4,1,NA,true,true,false,Table 1; Table 2; Fig. 2,单菌处理；compatible 不适用
+T04,Pte,灰孔多年卧孔菌,Perenniporia tephropora,single,FU-6,1,NA,true,true,false,Table 1; Table 2; Fig. 2,单菌处理；compatible 不适用
+T05,Tal+Ani,安拉阿巴德篮状菌 + 黑曲霉,Talaromyces allahabadensis + Aspergillus niger,dual,FU-1+FU-4,0.5+0.5,true,false,true,false,Table 2; Fig. 3D,兼容双菌组合，进入降解试验
+T06,Tal+Pte,安拉阿巴德篮状菌 + 灰孔多年卧孔菌,Talaromyces allahabadensis + Perenniporia tephropora,dual,FU-1+FU-6,0.5+0.5,true,false,true,false,Table 2; Fig. 3E,兼容双菌组合，进入降解试验
+T07,Ani+Pte,黑曲霉 + 灰孔多年卧孔菌,Aspergillus niger + Perenniporia tephropora,dual,FU-4+FU-6,0.5+0.5,true,false,true,false,Table 2; Fig. 3F,兼容双菌组合，进入降解试验；原文最强降解组合

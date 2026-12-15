@@ -1,0 +1,7 @@
+combo_id,strain_left_code,strain_right_code,outcome,inhibition_zone,mapped_treatment_code,is_synthetic,source_ref,notes
+A,Tal,Tac,antagonistic,true,NA,false,Fig. 3A,有抑菌圈，表现相互拮抗
+B,Tac,Ani,antagonistic,true,NA,false,Fig. 3B,有抑菌圈，表现相互拮抗
+C,Tac,Pte,antagonistic,true,NA,false,Fig. 3C,有抑菌圈，表现相互拮抗
+D,Tal,Ani,compatible,false,Tal+Ani,false,Fig. 3D,菌落可接触生长，具备组合降解潜能
+E,Tal,Pte,compatible,false,Tal+Pte,false,Fig. 3E,菌落可接触生长，具备组合降解潜能
+F,Ani,Pte,compatible,false,Ani+Pte,false,Fig. 3F,菌落可接触生长，具备组合降解潜能

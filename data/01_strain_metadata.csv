@@ -1,0 +1,5 @@
+strain_code,species_name_zh,species_name_latin,genbank_accession,closest_match_species,closest_match_accession,similarity_pct,is_synthetic,source_ref
+FU-1,安拉阿巴德篮状菌,Talaromyces allahabadensis,OQ804643,Talaromyces allahabadensis,MH727608,100.0,false,Table 1
+FU-2,刺孢篮状菌,Talaromyces aculeatus,OQ804660,Talaromyces aculeatus,HQ392496,100.0,false,Table 1
+FU-4,黑曲霉,Aspergillus niger,OQ804669,Aspergillus niger,MG228418,100.0,false,Table 1
+FU-6,灰孔多年卧孔菌,Perenniporia tephropora,OQ804677,Perenniporia tephropora,MW077095,99.84,false,Table 1

@@ -1,0 +1,9 @@
+characterization_id,method,sample_state,metric,value_numeric,unit,qualitative_finding,is_synthetic,source_ref,notes
+CHR01,XRD,before,crystallinity_index,22.44,percent,NA,false,Section 2.5.2; Fig. 5,中文正文与中文摘要一致
+CHR02,XRD,after,crystallinity_index,32.53,percent,非结晶区（2θ = 18.0°）衍射峰下降，结晶区（2θ = 22.5°）衍射峰无明显变化；结晶度由 22.44% 升至 32.53%,false,Section 2.5.2; Fig. 5,英文摘要写作 32.52%；此处采用中文正文与中文摘要的 32.53%
+CHR03,FTIR,both,peak_band,3400.0,cm^-1,—OH 伸缩振动吸收峰下降，部分氢键被破坏，分子间作用力减弱,false,Section 2.5.1; Fig. 4,定性描述；未做光谱数字化复现
+CHR04,FTIR,both,peak_band,1460.0,cm^-1,半纤维素亚甲基（CH2）弯曲振动吸收峰下降，半纤维素结构被破坏,false,Section 2.5.1; Fig. 4,定性描述；未做光谱数字化复现
+CHR05,FTIR,both,peak_band,1370.0,cm^-1,纤维素 CH2 摇摆振动相关吸收峰下降,false,Section 2.5.1; Fig. 4,定性描述；未做光谱数字化复现
+CHR06,FTIR,both,peak_band,1315.0,cm^-1,C—H 弯曲振动相关吸收峰下降，表明真菌组合对纤维素具有分解能力,false,Section 2.5.1; Fig. 4,定性描述；未做光谱数字化复现
+CHR07,FTIR,both,peak_band,1235.0,cm^-1,半纤维素-木质素复合物 O=C—C 伸缩振动相关吸收峰下降，部分复合结构被瓦解,false,Section 2.5.1; Fig. 4,定性描述；未做光谱数字化复现
+CHR08,FTIR,both,peak_band,1160.0,cm^-1,碳链中 C—O—C 伸缩振动相关吸收峰下降，部分碳链结构被破坏，聚合度下降,false,Section 2.5.1; Fig. 4,定性描述；未做光谱数字化复现

@@ -1,0 +1,2 @@
+simulation_id,n_sim,z_pattern,simulation_seed,formula,scope,required_disclaimer,is_synthetic,notes
+SIM20230140,3,"[-1, 0, 1]",20230140,value = mean + z * sd,Table 2; Fig. 2,本数据并非作者原始观测值，而是根据原文表 2 与图 2 的均值、标准差重建的模拟数据，仅用于复现流程和统计方法演示；图 2 部分均值和误差线为图像数字化估计，重复数 n 为假设值。,true,replicate_id 1/2/3 分别对应 z = -1/0/1；等重复数设计

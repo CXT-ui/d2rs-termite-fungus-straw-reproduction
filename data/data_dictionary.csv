@@ -1,0 +1,104 @@
+file_name,field_name,meaning_zh,dtype,allowed_values,required,notes
+01_strain_metadata.csv,strain_code,菌株编号,string,FU-1 | FU-2 | FU-4 | FU-6,true,与 Table 1 一致
+01_strain_metadata.csv,species_name_zh,菌种中文名,string,文本,true,NA
+01_strain_metadata.csv,species_name_latin,菌种拉丁名,string,文本,true,NA
+01_strain_metadata.csv,genbank_accession,GenBank 登录号,string,文本,true,原文测序结果
+01_strain_metadata.csv,closest_match_species,BLAST 最近似菌种,string,文本,true,NA
+01_strain_metadata.csv,closest_match_accession,最近似菌种 GenBank 登录号,string,文本,true,NA
+01_strain_metadata.csv,similarity_pct,序列相似度,float,0-100,true,单位：%
+01_strain_metadata.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+01_strain_metadata.csv,source_ref,原文出处,string,Table 1 | Table 2 | Fig. 2 | Fig. 3A-F | Section 2.2 | Section 2.5.1 | Section 2.5.2,true,NA
+02_treatment_metadata.csv,treatment_id,处理组编号,string,T01-T07,true,NA
+02_treatment_metadata.csv,treatment_code,处理组标准代码,string,Tal | Tac | Ani | Pte | Tal+Ani | Tal+Pte | Ani+Pte,true,全项目统一命名
+02_treatment_metadata.csv,treatment_name_zh,处理组中文名,string,文本,true,NA
+02_treatment_metadata.csv,treatment_name_latin,处理组拉丁名,string,文本,true,双菌用 + 连接
+02_treatment_metadata.csv,treatment_type,处理类型,enum,single | dual,true,NA
+02_treatment_metadata.csv,strain_codes,组成菌株编号,string,单菌为 FU-x；双菌用 + 连接,true,NA
+02_treatment_metadata.csv,inoculation_ratio,接种比例,string,1 | 0.5+0.5,true,双菌各占 1/2
+02_treatment_metadata.csv,compatible,双菌是否兼容,boolean_string,true | false | NA,true,单菌填 NA
+02_treatment_metadata.csv,enzyme_assay_included,是否进入酶活试验,boolean_string,true | false,true,NA
+02_treatment_metadata.csv,degradation_assay_included,是否进入降解试验,boolean_string,true | false,true,NA
+02_treatment_metadata.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+02_treatment_metadata.csv,source_ref,原文出处,string,Table 1 | Table 2 | Fig. 2 | Fig. 3A-F | Section 2.2 | Section 2.5.1 | Section 2.5.2,true,NA
+02_treatment_metadata.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA
+03_antagonism_results.csv,combo_id,对峙组合编号,string,A-F,true,对应 Fig. 3A-F
+03_antagonism_results.csv,strain_left_code,对峙左侧菌株代码,string,Tal | Tac | Ani | Pte,true,NA
+03_antagonism_results.csv,strain_right_code,对峙右侧菌株代码,string,Tal | Tac | Ani | Pte,true,NA
+03_antagonism_results.csv,outcome,对峙结果,enum,antagonistic | compatible,true,NA
+03_antagonism_results.csv,inhibition_zone,是否产生抑菌圈,boolean_string,true | false,true,NA
+03_antagonism_results.csv,mapped_treatment_code,对应的降解处理组,string,Tal+Ani | Tal+Pte | Ani+Pte | NA,true,无对应时填 NA
+03_antagonism_results.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+03_antagonism_results.csv,source_ref,原文出处,string,Table 1 | Table 2 | Fig. 2 | Fig. 3A-F | Section 2.2 | Section 2.5.1 | Section 2.5.2,true,NA
+03_antagonism_results.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA
+04_enzyme_activity_summary.csv,enzyme_record_id,酶活汇总记录编号,string,ENZ01-ENZ12,true,NA
+04_enzyme_activity_summary.csv,treatment_code,处理组标准代码,string,Tal | Tac | Ani | Pte | Tal+Ani | Tal+Pte | Ani+Pte,true,全项目统一命名
+04_enzyme_activity_summary.csv,strain_code,菌株编号,string,FU-1 | FU-2 | FU-4 | FU-6,true,与 Table 1 一致
+04_enzyme_activity_summary.csv,enzyme_type,纤维素酶类型,enum,endo_glucanase | exo_glucanase | beta_glucosidase,true,NA
+04_enzyme_activity_summary.csv,mean_value,均值,float,数值,true,单位见 unit 列
+04_enzyme_activity_summary.csv,sd_value,标准差,float,数值,true,单位见 unit 列
+04_enzyme_activity_summary.csv,unit,单位,enum,ukat_per_L | percent | cm^-1 | NA,true,ukat_per_L 即 μkat·L^-1
+04_enzyme_activity_summary.csv,mean_origin,均值来源,enum,table_exact | text_exact | figure_digitized | NA,true,NA
+04_enzyme_activity_summary.csv,sd_origin,标准差来源,enum,table_exact | figure_digitized | NA,true,NA
+04_enzyme_activity_summary.csv,n_published,原文重复数,string,NA,true,原文未报告，统一写 NA
+04_enzyme_activity_summary.csv,n_sim,模拟重复数,integer,3,true,固定 n_sim = 3
+04_enzyme_activity_summary.csv,published_sig_group,原文小写字母分组,string,如 a、bc、e，或 NA,true,仅作复现对照
+04_enzyme_activity_summary.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+04_enzyme_activity_summary.csv,source_ref,原文出处,string,Table 1 | Table 2 | Fig. 2 | Fig. 3A-F | Section 2.2 | Section 2.5.1 | Section 2.5.2,true,NA
+04_enzyme_activity_summary.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA
+05_enzyme_replicates_synthetic.csv,enzyme_obs_id,酶活模拟观测编号,string,ENZR001-ENZR036,true,NA
+05_enzyme_replicates_synthetic.csv,enzyme_record_id,酶活汇总记录编号,string,ENZ01-ENZ12,true,NA
+05_enzyme_replicates_synthetic.csv,treatment_code,处理组标准代码,string,Tal | Tac | Ani | Pte | Tal+Ani | Tal+Pte | Ani+Pte,true,全项目统一命名
+05_enzyme_replicates_synthetic.csv,enzyme_type,纤维素酶类型,enum,endo_glucanase | exo_glucanase | beta_glucosidase,true,NA
+05_enzyme_replicates_synthetic.csv,replicate_id,模拟重复编号,integer,1 | 2 | 3,true,对应 z = -1 | 0 | 1
+05_enzyme_replicates_synthetic.csv,simulation_z,模拟标准化残差,integer,-1 | 0 | 1,true,NA
+05_enzyme_replicates_synthetic.csv,activity_value,模拟酶活性观测值,float,数值,true,单位 kukat_per_L
+05_enzyme_replicates_synthetic.csv,unit,单位,enum,ukat_per_L | percent | cm^-1 | NA,true,ukat_per_L 即 μkat·L^-1
+05_enzyme_replicates_synthetic.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+05_enzyme_replicates_synthetic.csv,simulation_seed,随机种子,integer,20230140,true,固定值
+05_enzyme_replicates_synthetic.csv,generation_method,模拟生成方法,string,mean_plus_z_times_sd,true,value = mean + z * sd
+05_enzyme_replicates_synthetic.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA
+06_degradation_summary.csv,degradation_record_id,降解率汇总记录编号,string,DEG01-DEG28,true,NA
+06_degradation_summary.csv,treatment_code,处理组标准代码,string,Tal | Tac | Ani | Pte | Tal+Ani | Tal+Pte | Ani+Pte,true,全项目统一命名
+06_degradation_summary.csv,component,降解指标,enum,dry_matter | cellulose | hemicellulose | lignin,true,NA
+06_degradation_summary.csv,mean_value,均值,float,数值,true,单位见 unit 列
+06_degradation_summary.csv,sd_value,标准差,float,数值,true,单位见 unit 列
+06_degradation_summary.csv,unit,单位,enum,ukat_per_L | percent | cm^-1 | NA,true,ukat_per_L 即 μkat·L^-1
+06_degradation_summary.csv,mean_origin,均值来源,enum,table_exact | text_exact | figure_digitized | NA,true,NA
+06_degradation_summary.csv,sd_origin,标准差来源,enum,table_exact | figure_digitized | NA,true,NA
+06_degradation_summary.csv,n_published,原文重复数,string,NA,true,原文未报告，统一写 NA
+06_degradation_summary.csv,n_sim,模拟重复数,integer,3,true,固定 n_sim = 3
+06_degradation_summary.csv,published_sig_group,原文小写字母分组,string,如 a、bc、e，或 NA,true,仅作复现对照
+06_degradation_summary.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+06_degradation_summary.csv,source_ref,原文出处,string,Table 1 | Table 2 | Fig. 2 | Fig. 3A-F | Section 2.2 | Section 2.5.1 | Section 2.5.2,true,NA
+06_degradation_summary.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA
+07_degradation_replicates_synthetic.csv,degradation_obs_id,降解率模拟观测编号,string,DEGR001-DEGR084,true,NA
+07_degradation_replicates_synthetic.csv,degradation_record_id,降解率汇总记录编号,string,DEG01-DEG28,true,NA
+07_degradation_replicates_synthetic.csv,treatment_code,处理组标准代码,string,Tal | Tac | Ani | Pte | Tal+Ani | Tal+Pte | Ani+Pte,true,全项目统一命名
+07_degradation_replicates_synthetic.csv,component,降解指标,enum,dry_matter | cellulose | hemicellulose | lignin,true,NA
+07_degradation_replicates_synthetic.csv,replicate_id,模拟重复编号,integer,1 | 2 | 3,true,对应 z = -1 | 0 | 1
+07_degradation_replicates_synthetic.csv,simulation_z,模拟标准化残差,integer,-1 | 0 | 1,true,NA
+07_degradation_replicates_synthetic.csv,degradation_value,模拟降解率观测值,float,数值,true,单位 percent
+07_degradation_replicates_synthetic.csv,unit,单位,enum,ukat_per_L | percent | cm^-1 | NA,true,ukat_per_L 即 μkat·L^-1
+07_degradation_replicates_synthetic.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+07_degradation_replicates_synthetic.csv,simulation_seed,随机种子,integer,20230140,true,固定值
+07_degradation_replicates_synthetic.csv,generation_method,模拟生成方法,string,mean_plus_z_times_sd,true,value = mean + z * sd
+07_degradation_replicates_synthetic.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA
+08_characterization_summary.csv,characterization_id,理化表征记录编号,string,CHR01-CHR08,true,NA
+08_characterization_summary.csv,method,理化表征方法,enum,FTIR | XRD,true,NA
+08_characterization_summary.csv,sample_state,样品状态,enum,before | after | both,true,NA
+08_characterization_summary.csv,metric,表征指标,enum,crystallinity_index | peak_band,true,NA
+08_characterization_summary.csv,value_numeric,表征数值,float,数值或 NA,true,结晶度单位为 percent；峰位单位为 cm^-1
+08_characterization_summary.csv,unit,单位,enum,ukat_per_L | percent | cm^-1 | NA,true,ukat_per_L 即 μkat·L^-1
+08_characterization_summary.csv,qualitative_finding,定性描述,string,中文文本或 NA,true,Fig. 4/5 仅做定性描述，不做曲线数字化
+08_characterization_summary.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+08_characterization_summary.csv,source_ref,原文出处,string,Table 1 | Table 2 | Fig. 2 | Fig. 3A-F | Section 2.2 | Section 2.5.1 | Section 2.5.2,true,NA
+08_characterization_summary.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA
+09_simulation_manifest.csv,simulation_id,模拟批次编号,string,SIM20230140,true,NA
+09_simulation_manifest.csv,n_sim,模拟重复数,integer,3,true,固定 n_sim = 3
+09_simulation_manifest.csv,z_pattern,标准化残差模式,string,"[-1, 0, 1]",true,n = 3 时固定使用
+09_simulation_manifest.csv,simulation_seed,随机种子,integer,20230140,true,固定值
+09_simulation_manifest.csv,formula,模拟数据公式,string,value = mean + z * sd,true,NA
+09_simulation_manifest.csv,scope,模拟数据适用复现范围,string,Table 2; Fig. 2,true,NA
+09_simulation_manifest.csv,required_disclaimer,强制声明原文,string,完整中文声明,true,所有使用模拟数据的图和报告必须逐字保留
+09_simulation_manifest.csv,is_synthetic,是否为模拟数据,boolean_string,true | false,true,仅允许小写 true / false
+09_simulation_manifest.csv,notes,备注,string,文本或 NA,true,无内容统一写 NA

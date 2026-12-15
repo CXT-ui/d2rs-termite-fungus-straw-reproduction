@@ -1,0 +1,15 @@
+analysis_id,dataset_type,response,test_name,statistic,df1,df2,p_value,alpha,significant,is_synthetic,notes
+ENZ_01,enzyme_activity,endo_glucanase,levene,1.1376146788990902,3,8,0.3906818482611133,0.05,false,true,Levene 方差齐性检验；center=mean；k=4，N=12
+ENZ_01,enzyme_activity,endo_glucanase,one_way_anova,276.45141546526844,3,8,2.0424782102093036e-08,0.05,true,true,单因素方差分析；k=4，N=12；等重复 n=3
+ENZ_02,enzyme_activity,exo_glucanase,levene,0.2509448223733941,3,8,0.8585516988033238,0.05,false,true,Levene 方差齐性检验；center=mean；k=4，N=12
+ENZ_02,enzyme_activity,exo_glucanase,one_way_anova,85.56977324263033,3,8,2.0279985551855915e-06,0.05,true,true,单因素方差分析；k=4，N=12；等重复 n=3
+ENZ_03,enzyme_activity,beta_glucosidase,levene,0.7747090498523471,3,8,0.540083718560084,0.05,false,true,Levene 方差齐性检验；center=mean；k=4，N=12
+ENZ_03,enzyme_activity,beta_glucosidase,one_way_anova,1395.1530328295983,3,8,3.257160960734401e-11,0.05,true,true,单因素方差分析；k=4，N=12；等重复 n=3
+DEG_01,degradation_rate,dry_matter,levene,0.9738894540522239,6,14,0.47765269234473395,0.05,false,true,Levene 方差齐性检验；center=mean；k=7，N=21
+DEG_01,degradation_rate,dry_matter,one_way_anova,44.77805188199398,6,14,2.4087457983134816e-08,0.05,true,true,单因素方差分析；k=7，N=21；等重复 n=3
+DEG_02,degradation_rate,cellulose,levene,1.4597596741046277,6,14,0.2613667607277878,0.05,false,true,Levene 方差齐性检验；center=mean；k=7，N=21
+DEG_02,degradation_rate,cellulose,one_way_anova,110.03344669460476,6,14,5.7776296513187926e-11,0.05,true,true,单因素方差分析；k=7，N=21；等重复 n=3
+DEG_03,degradation_rate,hemicellulose,levene,0.33677107898362507,6,14,0.9061082709648085,0.05,false,true,Levene 方差齐性检验；center=mean；k=7，N=21
+DEG_03,degradation_rate,hemicellulose,one_way_anova,190.30528557921838,6,14,1.3479770195813339e-12,0.05,true,true,单因素方差分析；k=7，N=21；等重复 n=3
+DEG_04,degradation_rate,lignin,levene,0.6433061149941438,6,14,0.6948458270919732,0.05,false,true,Levene 方差齐性检验；center=mean；k=7，N=21
+DEG_04,degradation_rate,lignin,one_way_anova,34.024349499512205,6,14,1.4381108259343022e-07,0.05,true,true,单因素方差分析；k=7，N=21；等重复 n=3

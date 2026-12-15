@@ -1,0 +1,22 @@
+summary_id,analysis_id,dataset_type,response,method,cld_map,paper_cld_map,matches_paper_partition,n_mismatched_pairs,mismatched_pairs,is_synthetic,notes
+ENZ_01_tukey_hsd,ENZ_01,enzyme_activity,endo_glucanase,tukey_hsd,Tal:b; Tac:c; Ani:a; Pte:b,Tal:b; Tac:c; Ani:a; Pte:b,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_01_lsd,ENZ_01,enzyme_activity,endo_glucanase,lsd,Tal:b; Tac:d; Ani:a; Pte:c,Tal:b; Tac:c; Ani:a; Pte:b,false,1,Tal vs Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_01_duncan,ENZ_01,enzyme_activity,endo_glucanase,duncan,Tal:b; Tac:d; Ani:a; Pte:c,Tal:b; Tac:c; Ani:a; Pte:b,false,1,Tal vs Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_02_tukey_hsd,ENZ_02,enzyme_activity,exo_glucanase,tukey_hsd,Tal:b; Tac:c; Ani:a; Pte:c,Tal:b; Tac:c; Ani:a; Pte:c,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_02_lsd,ENZ_02,enzyme_activity,exo_glucanase,lsd,Tal:b; Tac:c; Ani:a; Pte:c,Tal:b; Tac:c; Ani:a; Pte:c,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_02_duncan,ENZ_02,enzyme_activity,exo_glucanase,duncan,Tal:b; Tac:c; Ani:a; Pte:c,Tal:b; Tac:c; Ani:a; Pte:c,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_03_tukey_hsd,ENZ_03,enzyme_activity,beta_glucosidase,tukey_hsd,Tal:a; Tac:c; Ani:b; Pte:c,Tal:a; Tac:c; Ani:b; Pte:c,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_03_lsd,ENZ_03,enzyme_activity,beta_glucosidase,lsd,Tal:a; Tac:c; Ani:b; Pte:c,Tal:a; Tac:c; Ani:b; Pte:c,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+ENZ_03_duncan,ENZ_03,enzyme_activity,beta_glucosidase,duncan,Tal:a; Tac:c; Ani:b; Pte:c,Tal:a; Tac:c; Ani:b; Pte:c,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_01_tukey_hsd,DEG_01,degradation_rate,dry_matter,tukey_hsd,Tal:d; Tac:bc; Ani:c; Pte:ab; Tal+Ani:bc; Tal+Pte:d; Ani+Pte:a,Tal:e; Tac:bc; Ani:cd; Pte:ab; Tal+Ani:bc; Tal+Pte:de; Ani+Pte:a,false,1,Ani vs Tal+Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_01_lsd,DEG_01,degradation_rate,dry_matter,lsd,Tal:d; Tac:b; Ani:b; Pte:a; Tal+Ani:b; Tal+Pte:c; Ani+Pte:a,Tal:e; Tac:bc; Ani:cd; Pte:ab; Tal+Ani:bc; Tal+Pte:de; Ani+Pte:a,false,4,Tal vs Tal+Pte; Tac vs Pte; Ani vs Tal+Pte; Pte vs Tal+Ani,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_01_duncan,DEG_01,degradation_rate,dry_matter,duncan,Tal:d; Tac:b; Ani:b; Pte:a; Tal+Ani:b; Tal+Pte:c; Ani+Pte:a,Tal:e; Tac:bc; Ani:cd; Pte:ab; Tal+Ani:bc; Tal+Pte:de; Ani+Pte:a,false,4,Tal vs Tal+Pte; Tac vs Pte; Ani vs Tal+Pte; Pte vs Tal+Ani,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_02_tukey_hsd,DEG_02,degradation_rate,cellulose,tukey_hsd,Tal:e; Tac:cd; Ani:bc; Pte:d; Tal+Ani:c; Tal+Pte:b; Ani+Pte:a,Tal:e; Tac:c; Ani:bc; Pte:d; Tal+Ani:bc; Tal+Pte:b; Ani+Pte:a,false,2,Tac vs Pte; Tal+Ani vs Tal+Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_02_lsd,DEG_02,degradation_rate,cellulose,lsd,Tal:e; Tac:c; Ani:c; Pte:d; Tal+Ani:c; Tal+Pte:b; Ani+Pte:a,Tal:e; Tac:c; Ani:bc; Pte:d; Tal+Ani:bc; Tal+Pte:b; Ani+Pte:a,false,2,Ani vs Tal+Pte; Tal+Ani vs Tal+Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_02_duncan,DEG_02,degradation_rate,cellulose,duncan,Tal:e; Tac:c; Ani:c; Pte:d; Tal+Ani:c; Tal+Pte:b; Ani+Pte:a,Tal:e; Tac:c; Ani:bc; Pte:d; Tal+Ani:bc; Tal+Pte:b; Ani+Pte:a,false,2,Ani vs Tal+Pte; Tal+Ani vs Tal+Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_03_tukey_hsd,DEG_03,degradation_rate,hemicellulose,tukey_hsd,Tal:d; Tac:d; Ani:c; Pte:a; Tal+Ani:c; Tal+Pte:b; Ani+Pte:b,Tal:d; Tac:d; Ani:c; Pte:a; Tal+Ani:c; Tal+Pte:b; Ani+Pte:b,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_03_lsd,DEG_03,degradation_rate,hemicellulose,lsd,Tal:d; Tac:d; Ani:c; Pte:a; Tal+Ani:c; Tal+Pte:b; Ani+Pte:b,Tal:d; Tac:d; Ani:c; Pte:a; Tal+Ani:c; Tal+Pte:b; Ani+Pte:b,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_03_duncan,DEG_03,degradation_rate,hemicellulose,duncan,Tal:d; Tac:d; Ani:c; Pte:a; Tal+Ani:c; Tal+Pte:b; Ani+Pte:b,Tal:d; Tac:d; Ani:c; Pte:a; Tal+Ani:c; Tal+Pte:b; Ani+Pte:b,true,0,NA,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_04_tukey_hsd,DEG_04,degradation_rate,lignin,tukey_hsd,Tal:b; Tac:a; Ani:a; Pte:a; Tal+Ani:a; Tal+Pte:b; Ani+Pte:b,Tal:c; Tac:a; Ani:a; Pte:a; Tal+Ani:ab; Tal+Pte:c; Ani+Pte:bc,false,1,Tal+Ani vs Ani+Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_04_lsd,DEG_04,degradation_rate,lignin,lsd,Tal:d; Tac:a; Ani:ab; Pte:a; Tal+Ani:b; Tal+Pte:cd; Ani+Pte:c,Tal:c; Tac:a; Ani:a; Pte:a; Tal+Ani:ab; Tal+Pte:c; Ani+Pte:bc,false,4,Tal vs Ani+Pte; Tac vs Tal+Ani; Pte vs Tal+Ani; Tal+Ani vs Ani+Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异
+DEG_04_duncan,DEG_04,degradation_rate,lignin,duncan,Tal:d; Tac:a; Ani:ab; Pte:a; Tal+Ani:b; Tal+Pte:cd; Ani+Pte:c,Tal:c; Tac:a; Ani:a; Pte:a; Tal+Ani:ab; Tal+Pte:c; Ani+Pte:bc,false,4,Tal vs Ani+Pte; Tac vs Tal+Ani; Pte vs Tal+Ani; Tal+Ani vs Ani+Pte,true,按组间是否共享字母比较分组结构，避免字母顺序差异

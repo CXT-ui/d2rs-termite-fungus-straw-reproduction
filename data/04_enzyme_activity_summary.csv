@@ -1,0 +1,13 @@
+enzyme_record_id,treatment_code,strain_code,enzyme_type,mean_value,sd_value,unit,mean_origin,sd_origin,n_published,n_sim,published_sig_group,is_synthetic,source_ref,notes
+ENZ01,Tal,FU-1,endo_glucanase,3.96,0.2,ukat_per_L,figure_digitized,figure_digitized,NA,3,b,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ02,Tal,FU-1,exo_glucanase,1.06,0.08,ukat_per_L,figure_digitized,figure_digitized,NA,3,b,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ03,Tal,FU-1,beta_glucosidase,11.133,0.1,ukat_per_L,text_exact,figure_digitized,NA,3,a,false,Fig. 2; Section 2.2,均值取自正文 2.2；SD 由 Fig. 2 误差线估计并假定为 SD
+ENZ04,Tac,FU-2,endo_glucanase,1.41,0.17,ukat_per_L,figure_digitized,figure_digitized,NA,3,c,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ05,Tac,FU-2,exo_glucanase,0.73,0.08,ukat_per_L,figure_digitized,figure_digitized,NA,3,c,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ06,Tac,FU-2,beta_glucosidase,1.06,0.17,ukat_per_L,figure_digitized,figure_digitized,NA,3,c,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ07,Ani,FU-4,endo_glucanase,4.361,0.07,ukat_per_L,text_exact,figure_digitized,NA,3,a,false,Fig. 2; Section 2.2,均值取自正文 2.2；SD 由 Fig. 2 误差线估计并假定为 SD
+ENZ08,Ani,FU-4,exo_glucanase,1.893,0.13,ukat_per_L,text_exact,figure_digitized,NA,3,a,false,Fig. 2; Section 2.2,均值取自正文 2.2；SD 由 Fig. 2 误差线估计并假定为 SD
+ENZ09,Ani,FU-4,beta_glucosidase,5.08,0.33,ukat_per_L,figure_digitized,figure_digitized,NA,3,b,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ10,Pte,FU-6,endo_glucanase,3.69,0.05,ukat_per_L,figure_digitized,figure_digitized,NA,3,b,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ11,Pte,FU-6,exo_glucanase,0.68,0.12,ukat_per_L,figure_digitized,figure_digitized,NA,3,c,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
+ENZ12,Pte,FU-6,beta_glucosidase,1.21,0.21,ukat_per_L,figure_digitized,figure_digitized,NA,3,c,false,Fig. 2; Section 2.2,均值与 SD 均由 Fig. 2 图像数字化估计；误差线按 SD 处理
